@@ -1,0 +1,48 @@
+Syncophony - Audio Mixing Prototype
+Copyright (c) 2026 Syncophony
+
+This project includes the following third-party components:
+
+1. MicDeck VAD 0.3 (driver-source/)
+   - License: MIT License
+   - Copyright: MicDeck contributors
+   - Upstream: https://github.com/3godzinyL/Virtual-Soundboard-Audio-Windows-Mixer
+   - Upstream commit: 4ec7e53c0ac37291187d92f3d75bf88af469895c
+   - The original LICENSE.md is retained in driver-source/LICENSE.md
+
+2. NumPy (used in engine_core/ modules)
+   - License: BSD 3-Clause
+   - Copyright: NumPy Developers
+   - https://numpy.org
+
+3. SciPy (used in engine_core/ modules)
+   - License: BSD 3-Clause
+   - Copyright: SciPy Developers
+   - https://scipy.org
+
+4. sounddevice (used in engine.py, inventory.py)
+   - License: MIT License
+   - Copyright: Matthias Geier
+   - https://python-sounddevice.readthedocs.io
+
+5. PortAudio (used via sounddevice)
+   - License: PortAudio License (BSD-like)
+   - Copyright: PortAudio Project
+   - https://www.portaudio.com
+
+## Scope / 範圍 / 范围 / Alcance
+
+This notice covers third-party components used by the Syncophony application,
+audio engine, and driver source. This public repository contains driver source;
+the application and engine are maintained in the private development repository.
+
+本告示涵蓋 Syncophony 應用程式、音訊引擎與驅動程式原始碼使用的第三方元件。本公開儲存庫目前提供驅動原始碼；應用程式與音訊引擎維護於私人開發儲存庫。
+
+本声明涵盖 Syncophony 应用程序、音频引擎和驱动程序源代码使用的第三方组件。本公开仓库目前提供驱动源代码；应用程序和音频引擎维护在私人开发仓库中。
+
+Este aviso cubre los componentes de terceros utilizados por la aplicación, el motor de audio y el código fuente del controlador de Syncophony. Este repositorio público contiene el código fuente del controlador; la aplicación y el motor de audio se mantienen en el repositorio privado de desarrollo.
+
+All third-party components are used in accordance with their respective
+licenses. The Syncophony project itself is licensed under the MIT License.
+For the full text of each license, refer to the respective source files or
+the original license files included with each component.
